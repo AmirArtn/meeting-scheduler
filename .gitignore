@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+venv/
+schedule_data.json
+.streamlit/secrets.toml
